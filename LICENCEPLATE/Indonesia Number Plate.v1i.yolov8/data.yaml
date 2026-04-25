@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['pelat nomor']
+
+roboflow:
+  workspace: akhiflop-detection-datasets
+  project: indonesia-number-plate
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/akhiflop-detection-datasets/indonesia-number-plate/dataset/1
